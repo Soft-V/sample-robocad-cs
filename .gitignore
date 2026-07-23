@@ -1,0 +1,11 @@
+# Build results
+bin/
+obj/
+
+# Rider / Visual Studio
+.idea/
+.vs/
+*.user
+
+# Logs
+*.log

@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>studica-sample</AssemblyName>
+    <RootNamespace>Sample.Studica</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="RobocadCs" Version="1.4.2" />
+  </ItemGroup>
+
+</Project>

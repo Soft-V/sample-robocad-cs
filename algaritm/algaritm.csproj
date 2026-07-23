@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>algaritm-sample</AssemblyName>
+    <RootNamespace>Sample.Algaritm</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="RobocadCs" Version="1.4.2" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+<Project>
+  <!-- Present so the library's root Directory.Build.props (which multi-targets
+       the library itself) does not apply to the samples. MSBuild uses only the
+       nearest Directory.Build.props, so this one shadows it. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <OutputType>Exe</OutputType>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+</Project>
